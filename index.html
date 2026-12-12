@@ -30,6 +30,40 @@ a{color:#17649b}
 .badge{display:inline-block;border:1px solid #d5a64b;color:#805c19;padding:3px 10px;border-radius:20px;font-size:13px}
 footer{text-align:center;background:#10243a;color:white;padding:25px}
 [hidden]{display:none!important}
+    .profile-menu{position:relative}
+.profile-menu summary{
+  list-style:none;
+  width:40px;
+  height:40px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border:1px solid #ffffff70;
+  border-radius:50%;
+  cursor:pointer;
+  color:white;
+}
+.profile-menu summary::-webkit-details-marker{display:none}
+.profile-menu summary svg{width:22px;height:22px}
+.menu-panel{
+  position:absolute;
+  right:0;
+  top:50px;
+  width:220px;
+  background:white;
+  border-radius:12px;
+  padding:8px;
+  box-shadow:0 8px 25px #0002;
+  z-index:10;
+}
+.menu-panel a{
+  display:block;
+  padding:10px 12px;
+  color:#243447;
+  text-decoration:none;
+  border-radius:7px;
+}
+.menu-panel a:hover{background:#f1f5f8}
 </style>
 </head>
 <body>
@@ -40,6 +74,26 @@ footer{text-align:center;background:#10243a;color:white;padding:25px}
 <button onclick="setLanguage('en')">EN</button>
 <button onclick="setLanguage('ru')">RU</button>
 </div>
+    <details class="profile-menu">
+  <summary aria-label="Open profile menu">
+    <svg viewBox="0 0 24 24" fill="none"
+         stroke="currentColor" stroke-width="2"
+         stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="8" r="4"/>
+      <path d="M4 21c0-4 3.5-7 8-7s8 3 8 7"/>
+    </svg>
+  </summary>
+  <div class="menu-panel">
+    <a href="#about" data-en="About the Project" data-ru="О проекте">About the Project</a>
+    <a href="#question" data-en="Main Research Question" data-ru="Главный вопрос">Main Research Question</a>
+    <a href="#areas" data-en="Research Areas" data-ru="Направления исследования">Research Areas</a>
+    <a href="#methodology" data-en="Methodology" data-ru="Методология">Methodology</a>
+    <a href="#desk" data-en="Research Desk" data-ru="Исследовательский раздел">Research Desk</a>
+    <a href="#sources" data-en="Sources & Data" data-ru="Источники и данные">Sources & Data</a>
+    <a href="#library" data-en="Research Library" data-ru="Научная библиотека">Research Library</a>
+    <a href="#principles" data-en="Research Principles" data-ru="Принципы исследования">Research Principles</a>
+  </div>
+    </details>
 </nav>
 <div class="hero">
 <div class="eyebrow" data-en="Independent student research project" data-ru="Независимый исследовательский проект"></div>
@@ -51,7 +105,7 @@ data-ru="Исследуем, как международные партнёрс�
 </header>
 
 <main>
-<section>
+<section id="about">
 <h2 data-en="About the Project" data-ru="О проекте"></h2>
 <p data-en="Uzbekistan Global Connections is an independent student-led research initiative. It examines the country's international partnerships using academic research, official statistics and verifiable evidence."
 data-ru="Uzbekistan Global Connections — независимая исследовательская инициатива учащегося. Проект изучает международные партнёрства страны на основе научных исследований, официальной статистики и проверяемых данных."></p>
@@ -59,13 +113,13 @@ data-ru="Uzbekistan Global Connections — независимая исследо
 data-ru="Проект не связан с каким-либо правительством, университетом или международным учреждением."></p>
 </section>
 
-<section>
+<section id="question">
 <h2 data-en="Main Research Question" data-ru="Главный исследовательский вопрос"></h2>
 <div class="question" data-en="How do Uzbekistan's international partnerships influence its economic development, foreign policy and future opportunities?"
 data-ru="Как международные партнёрства Узбекистана влияют на экономическое развитие, внешнюю политику и будущие возможности страны?"></div>
 </section>
 
-<section>
+<section id="areas">
 <h2 data-en="Research Areas" data-ru="Направления исследования"></h2>
 <div class="grid">
 <div class="tile">
@@ -91,7 +145,7 @@ data-ru="Образование, туризм и экологическое со
 </div>
 </section>
 
-<section>
+<section id="methodology">
 <h2 data-en="Methodology" data-ru="Методология"></h2>
 <ul data-en-list>
 <li>Use official statistics and academic research.</li>
@@ -107,14 +161,14 @@ data-ru="Образование, туризм и экологическое со
 </ul>
 </section>
 
-<section>
+<section id="desk">
 <h2 data-en="Research Desk" data-ru="Исследовательский раздел"></h2>
 <span class="badge" data-en="Research in progress" data-ru="Исследование в процессе"></span>
 <p data-en="Research reports, data analysis and survey findings will be published here after verification."
 data-ru="Исследовательские отчёты, анализ данных и результаты опроса будут опубликованы здесь после проверки."></p>
 </section>
 
-<section>
+<section id="sources">
 <h2 data-en="Sources & Data" data-ru="Источники и данные"></h2>
 <p data-en="The project draws on publicly available sources, including:"
 data-ru="Проект использует открытые источники, в том числе:"></p>
@@ -129,7 +183,7 @@ data-ru="Проект использует открытые источники, 
 <p class="small" data-en="Sources will be cited next to the claims they support. Publication dates and data definitions will be checked."
 data-ru="Источники будут указываться рядом с подтверждаемыми ими утверждениями. Даты публикации и определения показателей будут проверяться."></p>
 </section>
-<section>
+<section id="library">
 <h2 data-en="Research Library"
     data-ru="Научная библиотека">
     Research Library
@@ -209,7 +263,7 @@ Firdavs Kobilov (2025) — Uzbekistan’s regional foreign policy following the 
 The project distinguishes academic research, official reports and statistical databases. Sources will be reviewed and cited in individual research sections.
 </p>
 </section>
-<section>
+<section id="principles">
 <h2 data-en="Research Principles" data-ru="Принципы исследования"></h2>
 <p data-en="The project does not assume that every international partnership is automatically beneficial. It considers different perspectives, possible dependencies and limitations in available data. Any survey will be voluntary and anonymous."
 data-ru="Проект не предполагает, что любое международное партнёрство автоматически приносит пользу. Учитываются разные точки зрения, возможные зависимости и ограничения доступных данных. Любой опрос будет добровольным и анонимным."></p>
