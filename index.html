@@ -1,320 +1,76 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Independent student research on Uzbekistan's international partnerships.">
-<title>Uzbekistan Global Connections</title>
-<style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#f4f6f9;color:#243447;line-height:1.7}
-header{background:linear-gradient(135deg,#10243a,#205b85);color:white;padding:25px 7% 75px}
-nav{display:flex;justify-content:space-between;align-items:center;gap:12px}
-.logo{font-weight:bold;letter-spacing:1px}
-button{padding:8px 14px;border:1px solid #ccc;border-radius:20px;background:white;cursor:pointer}
-.hero{max-width:950px;margin:65px auto 0}
-.eyebrow{color:#f2c66d;text-transform:uppercase;letter-spacing:2px;font-size:13px}
-h1{font-size:clamp(36px,7vw,65px);line-height:1.1;margin:18px 0}
-.tagline{font-size:19px;color:#e4edf5}
-.hero p{max-width:700px;color:#e4edf5}
-main{max-width:1000px;margin:-35px auto 50px;padding:0 18px}
-section{background:white;padding:28px;margin-bottom:20px;border-radius:14px;box-shadow:0 5px 20px #10243a10}
-h2{color:#153653;margin-top:0}
-h3{color:#24628d;margin-bottom:5px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
-.tile{background:#f1f5f8;padding:17px;border-radius:10px}
-.question{border-left:4px solid #d5a64b;padding:14px;background:#faf7f0;font-weight:bold}
-.small{font-size:14px;color:#637487}
-a{color:#17649b}
-.badge{display:inline-block;border:1px solid #d5a64b;color:#805c19;padding:3px 10px;border-radius:20px;font-size:13px}
-footer{text-align:center;background:#10243a;color:white;padding:25px}
-[hidden]{display:none!important}
-    .profile-menu{position:relative}
-.profile-menu summary{
-  list-style:none;
-  width:40px;
-  height:40px;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  border:1px solid #ffffff70;
-  border-radius:50%;
-  cursor:pointer;
-  color:white;
-}
-.profile-menu summary::-webkit-details-marker{display:none}
-.profile-menu summary svg{width:22px;height:22px}
-.menu-panel{
-  position:absolute;
-  right:0;
-  top:50px;
-  width:220px;
-  background:white;
-  border-radius:12px;
-  padding:8px;
-  box-shadow:0 8px 25px #0002;
-  z-index:10;
-}
-.menu-panel a{
-  display:block;
-  padding:10px 12px;
-  color:#243447;
-  text-decoration:none;
-  border-radius:7px;
-}
-.menu-panel a:hover{background:#f1f5f8}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Independent student-led research on Uzbekistan's international partnerships.">
+  <meta name="theme-color" content="#10243a">
+  <title>Uzbekistan Global Connections</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<header>
-<nav>
-<div class="logo">UGC · RESEARCH INITIATIVE</div>
-<div>
-<button onclick="setLanguage('en')">EN</button>
-<button onclick="setLanguage('ru')">RU</button>
-</div>
-    <details class="profile-menu">
-  <summary aria-label="Open profile menu">
-    <svg viewBox="0 0 24 24" fill="none"
-         stroke="currentColor" stroke-width="2"
-         stroke-linecap="round" stroke-linejoin="round">
-      <circle cx="12" cy="8" r="4"/>
-      <path d="M4 21c0-4 3.5-7 8-7s8 3 8 7"/>
-    </svg>
-  </summary>
-  <div class="menu-panel">
-    <a href="#about" data-en="About the Project" data-ru="О проекте">About the Project</a>
-    <a href="#question" data-en="Main Research Question" data-ru="Главный вопрос">Main Research Question</a>
-    <a href="#areas" data-en="Research Areas" data-ru="Направления исследования">Research Areas</a>
-    <a href="#methodology" data-en="Methodology" data-ru="Методология">Methodology</a>
-    <a href="#desk" data-en="Research Desk" data-ru="Исследовательский раздел">Research Desk</a>
-    <a href="#sources" data-en="Sources & Data" data-ru="Источники и данные">Sources & Data</a>
-    <a href="#library" data-en="Research Library" data-ru="Научная библиотека">Research Library</a>
-    <a href="#principles" data-en="Research Principles" data-ru="Принципы исследования">Research Principles</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="index.html">UZBEKISTAN <span>GLOBAL CONNECTIONS</span></a>
+    <div class="header-controls">
+      <div class="language-switch" aria-label="Language">
+        <button id="enButton" type="button">EN</button>
+        <button id="ruButton" type="button">RU</button>
+      </div>
+      <button class="menu-toggle" id="menuToggle" type="button"
+        aria-expanded="false" aria-controls="mainNav">Menu ☰</button>
+    </div>
+    <nav class="nav" id="mainNav" aria-label="Main navigation">
+      <a href="index.html" data-en="Home" data-ru="Главная">Home</a>
+      <a href="about.html" data-en="About" data-ru="О проекте">About</a>
+      <a href="research.html" data-en="Research" data-ru="Исследования">Research</a>
+      <a href="findings.html" data-en="Findings" data-ru="Результаты">Findings</a>
+      <a href="library.html" data-en="Library" data-ru="Библиотека">Library</a>
+      <a href="sources.html" data-en="Sources" data-ru="Источники">Sources</a>
+    </nav>
   </div>
-    </details>
-</nav>
-<div class="hero">
-<div class="eyebrow" data-en="Independent student research project" data-ru="Независимый исследовательский проект"></div>
-<h1>Uzbekistan Global Connections</h1>
-<div class="tagline">Research · Dialogue · Development</div>
-<p data-en="Exploring how Uzbekistan's international partnerships shape economic development, foreign policy and future opportunities."
-data-ru="Исследуем, как международные партнёрства Узбекистана влияют на экономическое развитие, внешнюю политику и будущие возможности страны."></p>
-</div>
 </header>
 
 <main>
-<section id="about">
-<h2 data-en="About the Project" data-ru="О проекте"></h2>
-<p data-en="Uzbekistan Global Connections is an independent student-led research initiative. It examines the country's international partnerships using academic research, official statistics and verifiable evidence."
-data-ru="Uzbekistan Global Connections — независимая исследовательская инициатива учащегося. Проект изучает международные партнёрства страны на основе научных исследований, официальной статистики и проверяемых данных."></p>
-<p class="small" data-en="This project is not affiliated with any government, university or international institution."
-data-ru="Проект не связан с каким-либо правительством, университетом или международным учреждением."></p>
+
+<section class="hero">
+  <div class="container">
+    <p class="eyebrow" data-en="Independent Student-Led Research" data-ru="Независимый исследовательский проект">Independent Student-Led Research</p>
+    <h1 data-en="Uzbekistan Global Connections" data-ru="Международные связи Узбекистана">Uzbekistan Global Connections</h1>
+    <p data-en="Researching Uzbekistan's international partnerships, economic development, foreign policy and global opportunities."
+       data-ru="Исследуем международные партнёрства Узбекистана, экономическое развитие, внешнюю политику и глобальные возможности.">
+       Researching Uzbekistan's international partnerships, economic development, foreign policy and global opportunities.
+    </p>
+    <a class="button" href="research.html" data-en="Explore the Research" data-ru="Перейти к исследованиям">Explore the Research</a>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <h2 class="section-title" data-en="Understanding Uzbekistan's place in the world" data-ru="Понимание места Узбекистана в мире">Understanding Uzbekistan's place in the world</h2>
+    <p class="section-intro" data-en="This project examines how international partnerships shape Uzbekistan's economic development, diplomatic relations and future opportunities."
+       data-ru="Проект изучает, как международные партнёрства влияют на экономическое развитие Узбекистана, дипломатические отношения и будущие возможности страны.">
+       This project examines how international partnerships shape Uzbekistan's economic development, diplomatic relations and future opportunities.
+    </p>
+    <div class="grid">
+      <article class="card"><h3 data-en="Research" data-ru="Исследования">Research</h3><p data-en="Evidence-based analysis of international relationships." data-ru="Анализ международных отношений на основе проверяемых данных.">Evidence-based analysis of international relationships.</p></article>
+      <article class="card"><h3 data-en="Dialogue" data-ru="Диалог">Dialogue</h3><p data-en="Comparing perspectives and examining different viewpoints." data-ru="Сравнение точек зрения и рассмотрение различных подходов.">Comparing perspectives and examining different viewpoints.</p></article>
+      <article class="card"><h3 data-en="Development" data-ru="Развитие">Development</h3><p data-en="Exploring opportunities and challenges for the country's future." data-ru="Изучение возможностей и вызовов для будущего страны.">Exploring opportunities and challenges for the country's future.</p></article>
+    </div>
+  </div>
 </section>
 
-<section id="question">
-<h2 data-en="Main Research Question" data-ru="Главный исследовательский вопрос"></h2>
-<div class="question" data-en="How do Uzbekistan's international partnerships influence its economic development, foreign policy and future opportunities?"
-data-ru="Как международные партнёрства Узбекистана влияют на экономическое развитие, внешнюю политику и будущие возможности страны?"></div>
-</section>
-
-<section id="areas">
-<h2 data-en="Research Areas" data-ru="Направления исследования"></h2>
-<div class="grid">
-<div class="tile">
-<h3 data-en="Trade & Investment" data-ru="Торговля и инвестиции"></h3>
-<p class="small" data-en="Trade flows, investment and economic cooperation."
-data-ru="Торговые потоки, инвестиции и экономическое сотрудничество."></p>
-</div>
-<div class="tile">
-<h3 data-en="Infrastructure & Energy" data-ru="Инфраструктура и энергетика"></h3>
-<p class="small" data-en="Transport, connectivity and energy security."
-data-ru="Транспорт, связанность и энергетическая безопасность."></p>
-</div>
-<div class="tile">
-<h3 data-en="Regional Diplomacy" data-ru="Региональная дипломатия"></h3>
-<p class="small" data-en="Relations with Central Asian neighbours and global partners."
-data-ru="Отношения с соседями по Центральной Азии и международными партнёрами."></p>
-</div>
-<div class="tile">
-<h3 data-en="Education & Environment" data-ru="Образование и экология"></h3>
-<p class="small" data-en="Education, tourism and environmental cooperation."
-data-ru="Образование, туризм и экологическое сотрудничество."></p>
-</div>
-</div>
-</section>
-
-<section id="methodology">
-<h2 data-en="Methodology" data-ru="Методология"></h2>
-<ul data-en-list>
-<li>Use official statistics and academic research.</li>
-<li>Compare announced agreements with actual implementation.</li>
-<li>Examine benefits, costs, risks and limitations.</li>
-<li>Separate facts from interpretations and recommendations.</li>
-</ul>
-<ul data-ru-list hidden>
-<li>Использовать официальную статистику и научные исследования.</li>
-<li>Сравнивать объявленные соглашения с их фактической реализацией.</li>
-<li>Изучать выгоды, издержки, риски и ограничения.</li>
-<li>Отделять факты от интерпретаций и рекомендаций.</li>
-</ul>
-</section>
-
-<section id="desk">
-<h2 data-en="Research Desk" data-ru="Исследовательский раздел"></h2>
-<span class="badge" data-en="Research in progress" data-ru="Исследование в процессе"></span>
-<p data-en="Research reports, data analysis and survey findings will be published here after verification."
-data-ru="Исследовательские отчёты, анализ данных и результаты опроса будут опубликованы здесь после проверки."></p>
-</section>
-
-<section id="sources">
-    <section id="findings">
-  <h2 data-en="Research Findings"
-      data-ru="Результаты исследований">Research Findings</h2>
-
-  <h3 data-en="Uzbekistan's International Trade: Growth, Opportunities and Risks"
-      data-ru="Международная торговля Узбекистана: рост, возможности и риски"></h3>
-
-  <p data-en="In 2025, Uzbekistan's foreign trade turnover reached $81.2 billion, according to preliminary official statistics."
-     data-ru="В 2025 году внешнеторговый оборот Узбекистана достиг 81,2 млрд долларов США согласно предварительной официальной статистике."></p>
-
-  <ul>
-    <li data-en="Exports: $33.8 billion"
-        data-ru="Экспорт: 33,8 млрд долларов"></li>
-    <li data-en="Imports: $47.4 billion"
-        data-ru="Импорт: 47,4 млрд долларов"></li>
-    <li data-en="China's share: 21.2%"
-        data-ru="Доля Китая: 21,2%"></li>
-    <li data-en="Russia's share: 16.0%"
-        data-ru="Доля России: 16,0%"></li>
-  </ul>
-
-  <p data-en="Initial analysis: The figures show expanding international trade and a significant concentration of trade with China and Russia. However, trade concentration alone does not prove economic dependence. Further research should examine exports, imports, investment and alternative markets separately."
-     data-ru="Первичный анализ: данные показывают расширение международной торговли и значительную концентрацию товарооборота на Китае и России. Однако одна лишь концентрация торговли не доказывает экономическую зависимость. Дальнейшее исследование должно отдельно рассмотреть экспорт, импорт, инвестиции и альтернативные рынки."></p>
-
-  <p>
-    <strong>Source:</strong>
-    <a href="https://stat.uz/en/press-center/news-of-committee/66432-2025-jilda-zbekistonning-"
-       target="_blank">National Statistics Committee of Uzbekistan (2026)</a>
-  </p>
-    </section>
-<h2 data-en="Sources & Data" data-ru="Источники и данные"></h2>
-<p data-en="The project draws on publicly available sources, including:"
-data-ru="Проект использует открытые источники, в том числе:"></p>
-<ul>
-<li><a href="https://www.worldbank.org/en/country/uzbekistan" target="_blank" rel="noopener">World Bank — Uzbekistan</a></li>
-<li><a href="https://comtradeplus.un.org/" target="_blank" rel="noopener">UN Comtrade</a></li>
-<li><a href="https://unctad.org/" target="_blank" rel="noopener">UN Trade and Development</a></li>
-<li><a href="https://www.imf.org/en/Countries/UZB" target="_blank" rel="noopener">International Monetary Fund</a></li>
-<li><a href="https://stat.uz/en/" target="_blank" rel="noopener">Statistics Agency of Uzbekistan</a></li>
-<li><a href="https://www.mfa.uz/en" target="_blank" rel="noopener">Ministry of Foreign Affairs of Uzbekistan</a></li>
-</ul>
-<p class="small" data-en="Sources will be cited next to the claims they support. Publication dates and data definitions will be checked."
-data-ru="Источники будут указываться рядом с подтверждаемыми ими утверждениями. Даты публикации и определения показателей будут проверяться."></p>
-</section>
-<section id="library">
-<h2 data-en="Research Library"
-    data-ru="Научная библиотека">
-    Research Library
-</h2>
-
-<p data-en="Selected academic studies, official reports and statistical databases used to examine Uzbekistan's international partnerships from 1991 to 2026."
-   data-ru="Научные исследования, официальные отчёты и статистические базы для изучения международных партнёрств Узбекистана в период с 1991 по 2026 год.">
-   Selected academic studies and official reports.
-</p>
-
-<h3 data-en="Academic research"
-    data-ru="Научные исследования">Academic research</h3>
-<ul>
-<li>
-<a href="https://doi.org/10.1080/02634937.2025.2482186" target="_blank">
-Firdavs Kobilov (2025) — Uzbekistan’s regional foreign policy following the leadership change in 2016
-</a>
-</li>
-</ul>
-
-<h3 data-en="International organisations"
-    data-ru="Международные организации">International organisations</h3>
-
-<ul>
-  <li>
-    <a href="https://www.imf.org/en/Countries/UZB"
-       target="_blank"
-       data-en="IMF — Uzbekistan: Country Reports and Economic Analysis"
-       data-ru="МВФ — Узбекистан: страновые доклады и экономический анализ">
-       IMF — Uzbekistan: Country Reports and Economic Analysis
-    </a>
-  </li>
-  <li>
-    <a href="https://www.adb.org/countries/uzbekistan/main"
-       target="_blank"
-       data-en="Asian Development Bank — Uzbekistan"
-       data-ru="Азиатский банк развития — Узбекистан">
-       Asian Development Bank — Uzbekistan
-    </a>
-  </li>
-  <li>
-    <a href="https://unctad.org/country/uzbekistan"
-       target="_blank"
-       data-en="UNCTAD — Uzbekistan: Investment and Trade Research"
-       data-ru="ЮНКТАД — Узбекистан: исследования инвестиций и торговли">
-       UNCTAD — Uzbekistan: Investment and Trade Research
-    </a>
-  </li>
-  <li>
-    <a href="https://www.ebrd.com/where-we-are/uzbekistan.html"
-       target="_blank"
-       data-en="EBRD — Uzbekistan Country Strategy and Reports"
-       data-ru="ЕБРР — стратегия и отчёты по Узбекистану">
-       EBRD — Uzbekistan Country Strategy and Reports
-    </a>
-  </li>
-  <li>
-    <a href="https://www.oecd.org/en/countries/uzbekistan.html"
-       target="_blank"
-       data-en="OECD — Uzbekistan: Investment Policy and Economic Research"
-       data-ru="ОЭСР — инвестиционная политика и экономические исследования Узбекистана">
-       OECD — Uzbekistan: Investment Policy and Economic Research
-    </a>
-  </li>
-</ul>
-
-<h3 data-en="Statistical databases"
-    data-ru="Статистические базы данных">Statistical databases</h3>
-<ul>
-<li><a href="https://data.worldbank.org/country/uzbekistan" target="_blank">World Bank — World Development Indicators</a></li>
-<li><a href="https://comtradeplus.un.org/" target="_blank">UN Comtrade — International Trade Statistics</a></li>
-<li><a href="https://stat.uz/en/" target="_blank">Statistics Agency of Uzbekistan</a></li>
-</ul>
-
-<p class="small" data-en="The project distinguishes academic research, official reports and statistical databases. Sources will be reviewed and cited in individual research sections." 
-    data-ru="Проект разграничивает научные исследования, официальные отчёты и статистические базы данных. Источники будут проверяться и указываться в соответствующих исследовательских разделах.">
-The project distinguishes academic research, official reports and statistical databases. Sources will be reviewed and cited in individual research sections.
-</p>
-</section>
-<section id="principles">
-<h2 data-en="Research Principles" data-ru="Принципы исследования"></h2>
-<p data-en="The project does not assume that every international partnership is automatically beneficial. It considers different perspectives, possible dependencies and limitations in available data. Any survey will be voluntary and anonymous."
-data-ru="Проект не предполагает, что любое международное партнёрство автоматически приносит пользу. Учитываются разные точки зрения, возможные зависимости и ограничения доступных данных. Любой опрос будет добровольным и анонимным."></p>
-</section>
 </main>
 
-<footer>
-Uzbekistan Global Connections<br>
-Research · Dialogue · Development
+<footer class="site-footer">
+  <div class="container">
+    <p><strong>Uzbekistan Global Connections</strong></p>
+    <p>Research · Dialogue · Development</p>
+    <p>© 2026 · Independent Student-Led Research Project</p>
+  </div>
 </footer>
+<script src="js/main.js"></script>
 
-<script>
-function setLanguage(lang){
-document.documentElement.lang=lang;
-document.querySelectorAll("[data-en],[data-ru]").forEach(el=>{
-el.textContent=el.getAttribute("data-"+lang);
-});
-document.querySelector("[data-en-list]").hidden=lang!=="en";
-document.querySelector("[data-ru-list]").hidden=lang!=="ru";
-}
-setLanguage("en");
-</script>
+
 </body>
 </html>

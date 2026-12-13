@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Research findings and interactive data visualizations.">
+  <meta name="theme-color" content="#10243a">
+  <title>Research Findings | UGC</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="index.html">UZBEKISTAN <span>GLOBAL CONNECTIONS</span></a>
+    <div class="header-controls">
+      <div class="language-switch" aria-label="Language">
+        <button id="enButton" type="button">EN</button>
+        <button id="ruButton" type="button">RU</button>
+      </div>
+      <button class="menu-toggle" id="menuToggle" type="button"
+        aria-expanded="false" aria-controls="mainNav">Menu ☰</button>
+    </div>
+    <nav class="nav" id="mainNav" aria-label="Main navigation">
+      <a href="index.html" data-en="Home" data-ru="Главная">Home</a>
+      <a href="about.html" data-en="About" data-ru="О проекте">About</a>
+      <a href="research.html" data-en="Research" data-ru="Исследования">Research</a>
+      <a href="findings.html" data-en="Findings" data-ru="Результаты">Findings</a>
+      <a href="library.html" data-en="Library" data-ru="Библиотека">Library</a>
+      <a href="sources.html" data-en="Sources" data-ru="Источники">Sources</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="page-hero"><div class="container">
+  <h1 data-en="Research Findings" data-ru="Результаты исследования">Research Findings</h1>
+  <p data-en="A developing evidence-based review of Uzbekistan's international economic connections."
+     data-ru="Развивающийся анализ международных экономических связей Узбекистана на основе данных.">
+     A developing evidence-based review of Uzbekistan's international economic connections.
+  </p>
+</div></section>
+<section class="section"><div class="container">
+  <h2 class="section-title" data-en="Foreign Trade Structure (2025)" data-ru="Структура внешней торговли (2025)">Foreign Trade Structure (2025)</h2>
+  <p class="section-intro" data-en="Preliminary export and import figures, shown as shares of total trade turnover."
+     data-ru="Предварительные показатели экспорта и импорта в долях общего товарооборота.">
+     Preliminary export and import figures, shown as shares of total trade turnover.
+  </p>
+  <div class="stat-grid">
+    <article class="stat-card"><div class="stat-number">$81.2B</div><div class="stat-label" data-en="Total foreign trade turnover (preliminary)" data-ru="Общий внешнеторговый оборот (предварительно)">Total foreign trade turnover (preliminary)</div></article>
+    <article class="stat-card"><div class="stat-number">$33.8B</div><div class="stat-label" data-en="Exports (preliminary)" data-ru="Экспорт (предварительно)">Exports (preliminary)</div></article>
+    <article class="stat-card"><div class="stat-number">$47.4B</div><div class="stat-label" data-en="Imports (preliminary)" data-ru="Импорт (предварительно)">Imports (preliminary)</div></article>
+  </div>
+  <div class="chart-card">
+    <h2 data-en="Exports and Imports" data-ru="Экспорт и импорт">Exports and Imports</h2>
+    <div class="doughnut-wrap">
+      <canvas id="tradeChart" role="img" aria-label="Doughnut chart comparing exports and imports"></canvas>
+      <div class="chart-center">
+        <strong>$81.2B</strong>
+        <span data-en="Total trade" data-ru="Общий оборот">Total trade</span>
+      </div>
+    </div>
+    <p class="note" data-en="Exports: $33.8B (41.6%). Imports: $47.4B (58.4%). Shares are calculated from the displayed totals. Figures are preliminary and must be checked against the original official statistical release before being treated as final."
+       data-ru="Экспорт: $33,8 млрд (41,6%). Импорт: $47,4 млрд (58,4%). Доли рассчитаны на основе указанных значений. Данные предварительные и должны быть сверены с оригинальной официальной статистической публикацией перед использованием в качестве окончательных.">
+       Exports: $33.8B (41.6%). Imports: $47.4B (58.4%). Shares are calculated from the displayed totals. Figures are preliminary and must be checked against the original official statistical release before being treated as final.
+    </p>
+  </div>
+  <div class="card prose">
+    <h3 data-en="Initial interpretation" data-ru="Первичная интерпретация">Initial interpretation</h3>
+    <p data-en="The figures suggest that imports exceeded exports in the reported period. This alone does not establish economic dependence. Further analysis should examine the composition of trade, critical imports, export-market concentration, investment and the availability of alternative suppliers and markets."
+       data-ru="Показатели указывают, что импорт превышал экспорт в рассматриваемом периоде. Само по себе это не доказывает экономическую зависимость. Для дальнейшего анализа необходимо изучить структуру торговли, критически важный импорт, концентрацию экспортных рынков, инвестиции и наличие альтернативных поставщиков и рынков.">
+       The figures suggest that imports exceeded exports in the reported period. This alone does not establish economic dependence. Further analysis should examine the composition of trade, critical imports, export-market concentration, investment and the availability of alternative suppliers and markets.
+    </p>
+  </div>
+</div></section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p><strong>Uzbekistan Global Connections</strong></p>
+    <p>Research · Dialogue · Development</p>
+    <p>© 2026 · Independent Student-Led Research Project</p>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+<script src="js/charts.js"></script>
+
+</body>
+</html>
