@@ -1,0 +1,458 @@
+
+/* =====================================
+   UZBEKISTAN GLOBAL CONNECTIONS
+   Main responsive stylesheet
+===================================== */
+
+:root {
+  --navy: #10243a;
+  --blue: #205b85;
+  --blue-light: #eaf2f8;
+  --gold: #d5a64b;
+  --text: #243447;
+  --muted: #637487;
+  --background: #f4f6f9;
+  --white: #ffffff;
+  --border: #dce4eb;
+  --shadow: 0 5px 20px rgba(16, 36, 58, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--background);
+  color: var(--text);
+  line-height: 1.7;
+  font-size: 16px;
+}
+
+a {
+  color: var(--blue);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+/* Layout */
+
+.container {
+  width: min(1100px, 90%);
+  margin: 0 auto;
+}
+
+main {
+  min-height: 60vh;
+}
+
+.section {
+  padding: 35px 0;
+}
+
+.prose {
+  max-width: 850px;
+}
+
+.prose p {
+  margin-bottom: 22px;
+}
+
+/* Header */
+
+.site-header {
+  background: var(--navy);
+  color: var(--white);
+  padding: 18px 0;
+  position: relative;
+  z-index: 10;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+}
+
+.logo {
+  color: var(--white);
+  font-weight: 700;
+  letter-spacing: 1px;
+  font-size: 17px;
+  white-space: nowrap;
+}
+
+.logo span {
+  color: #e5bd69;
+}
+
+.header-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.language-switch {
+  display: flex;
+  gap: 6px;
+}
+
+.language-switch button {
+  background: transparent;
+  color: white;
+  border: 1px solid rgba(255,255,255,0.45);
+  border-radius: 6px;
+  padding: 7px 12px;
+}
+
+.language-switch button:hover {
+  background: var(--blue);
+}
+
+.menu-toggle {
+  display: none;
+  background: transparent;
+  color: white;
+  border: 1px solid rgba(255,255,255,0.45);
+  border-radius: 6px;
+  padding: 7px 12px;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav a {
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.nav a:hover {
+  color: #e5bd69;
+}
+
+/* Page hero */
+
+.page-hero {
+  background: linear-gradient(135deg, var(--navy), var(--blue));
+  color: white;
+  padding: 65px 0;
+}
+
+.page-hero h1 {
+  font-size: clamp(32px, 5vw, 48px);
+  line-height: 1.2;
+  margin: 0 0 15px;
+}
+
+.page-hero p {
+  max-width: 750px;
+  color: #e4edf5;
+  font-size: 18px;
+  margin: 0;
+}
+
+/* Headings */
+
+.section-title {
+  color: var(--navy);
+  font-size: 27px;
+  margin: 0 0 20px;
+}
+
+h2 {
+  line-height: 1.3;
+}
+
+h3 {
+  color: var(--blue);
+  margin-top: 0;
+  line-height: 1.4;
+}
+
+/* Cards and grids */
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.card,
+.library-item,
+.stat-card,
+.chart-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: var(--shadow);
+}
+
+.card p,
+.library-item p {
+  margin-bottom: 0;
+}
+
+.library-list {
+  display: grid;
+  gap: 18px;
+}
+
+.library-item h2 {
+  font-size: 21px;
+  color: var(--navy);
+  margin-top: 0;
+}
+
+.text-link {
+  display: inline-block;
+  margin-top: 12px;
+  font-weight: 700;
+}
+
+/* Statistics */
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 25px 0;
+}
+
+.stat-number {
+  color: var(--blue);
+  font-size: clamp(27px, 4vw, 36px);
+  font-weight: 700;
+}
+
+.stat-label {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* Doughnut chart */
+
+.chart-card {
+  margin: 25px 0;
+  text-align: center;
+}
+
+.chart-card h2 {
+  color: var(--navy);
+}
+
+.doughnut-wrap {
+  position: relative;
+  width: min(100%, 380px);
+  aspect-ratio: 1;
+  margin: 20px auto;
+}
+
+.doughnut-wrap canvas {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.chart-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  pointer-events: none;
+}
+
+.chart-center strong {
+  color: var(--navy);
+  font-size: clamp(22px, 4vw, 30px);
+}
+
+.chart-center span {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.note {
+  color: var(--muted);
+  font-size: 14px;
+  max-width: 750px;
+  margin: 20px auto 0;
+}
+
+/* Intro text */
+
+.section-intro {
+  color: var(--muted);
+  max-width: 800px;
+}
+
+/* Footer */
+
+.site-footer {
+  background: var(--navy);
+  color: white;
+  text-align: center;
+  padding: 28px 15px;
+  margin-top: 40px;
+}
+
+.site-footer p {
+  margin: 5px 0;
+}
+
+.site-footer p:last-child {
+  color: #b9c8d6;
+  font-size: 13px;
+}
+
+/* Lists */
+
+ul {
+  padding-left: 24px;
+}
+
+li {
+  margin-bottom: 9px;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+  .header-inner {
+    flex-wrap: wrap;
+  }
+
+  .nav {
+    gap: 13px;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 760px) {
+  body {
+    font-size: 15px;
+  }
+
+  .container {
+    width: 92%;
+  }
+
+  .header-inner {
+    gap: 12px;
+  }
+
+  .logo {
+    font-size: 14px;
+    white-space: normal;
+    max-width: 55%;
+  }
+
+  .header-controls {
+    margin-left: auto;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding-top: 12px;
+  }
+
+  .nav.open {
+    display: flex;
+  }
+
+  .nav a {
+    padding: 11px 5px;
+    border-top: 1px solid rgba(255,255,255,0.15);
+  }
+
+  .page-hero {
+    padding: 45px 0;
+  }
+
+  .page-hero p {
+    font-size: 16px;
+  }
+
+  .section {
+    padding: 25px 0;
+  }
+
+  .grid,
+  .stat-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .card,
+  .library-item,
+  .stat-card,
+  .chart-card {
+    padding: 19px;
+  }
+
+  .section-title {
+    font-size: 23px;
+  }
+
+  .doughnut-wrap {
+    width: min(100%, 320px);
+  }
+}
+
+/* Small phones */
+
+@media (max-width: 380px) {
+  .logo {
+    font-size: 12px;
+  }
+
+  .language-switch button,
+  .menu-toggle {
+    padding: 6px 8px;
+    font-size: 13px;
+  }
+
+  .page-hero h1 {
+    font-size: 30px;
+  }
+
+  .card,
+  .library-item,
+  .stat-card,
+  .chart-card {
+    padding: 15px;
+  }
+  }
+                         
